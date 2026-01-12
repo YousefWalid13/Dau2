@@ -1,6 +1,6 @@
-using System.Diagnostics;
 using Dau2.Models;
 using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
 
 namespace Dau2.Controllers
 {
